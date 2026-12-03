@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+ckpts/
+logs/
+data/
+*.pth
+*.pt
+libs/capeval/meteor/data/paraphrase-en.gz

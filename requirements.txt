@@ -1,0 +1,7 @@
+# torch==2.8.0 (CUDA 12.6) is installed first, see README
+transformers==5.9.0
+accelerate>=1.0
+spconv-cu126==2.3.8
+triton>=3.4
+numpy
+scipy
